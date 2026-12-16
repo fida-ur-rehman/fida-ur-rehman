@@ -1,157 +1,95 @@
-# 👋 Hey, I'm Fida Ur Rehman
+# Fida Ur Rehman
 
-\<div align="center">
+![Animated Profile Hero](https://www.gitskins.com/api/section/hero?username=fida-ur-rehman&theme=github-dark&style=aura)
 
-\<img src="[https://capsule-render.vercel.app/api?type=venom&height=220&text=FIDA%20UR%20REHMAN&fontSize=48&color=0:090979,50:3B82F6,100:8B5CF6&fontColor=ffffff&animation=fadeIn&fontAlignY=55&desc=AI%20Engineer%20%7C%20Full-Stack%20Developer&descAlignY=75&descSize=18](https://capsule-render.vercel.app/api?type=venom\&height=220\&text=FIDA%20UR%20REHMAN\&fontSize=48\&color=0:090979,50:3B82F6,100:8B5CF6\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=55\&desc=AI%20Engineer%20%7C%20Full-Stack%20Developer\&descAlignY=75\&descSize=18)" width="100%" />
+![3D Wordmark](https://www.gitskins.com/api/section/wordmark?username=fida-ur-rehman&theme=github-dark)
 
-\<br/>
-
-\<img src="[https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=19&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=650&lines=Building+intelligent+applications+%F0%9F%A4%96;Exploring+LLMs+%26+Computer+Vision+%F0%9F%A7%A0;Turning+ideas+into+real-world+products+%F0%9F%9A%80;Always+learning.+Always+building](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono\&size=19\&duration=3000\&pause=1000\&color=8B5CF6\&center=true\&vCenter=true\&width=650\&lines=Building+intelligent+applications+%F0%9F%A4%96;Exploring+LLMs+%26+Computer+Vision+%F0%9F%A7%A0;Turning+ideas+into+real-world+products+%F0%9F%9A%80;Always+learning.+Always+building)." />
-
-\<br/>\<br/>
-
-\<a href="[https://github.com/fida-ur-rehman](https://github.com/fida-ur-rehman)">
-\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-\</a>
-\<a href="[https://www.linkedin.com/](https://www.linkedin.com/)">
-\<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-\</a>
-
-\</div>
+![Typing SVG](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=17&duration=3000&pause=900&color=8B5CF6&center=true&vCenter=true&width=700&lines=AI+Engineer+%7C+Full-Stack+Developer;Building+Intelligent+Applications;Exploring+LLMs+%26+Computer+Vision;Turning+Ideas+Into+Real+Products)
 
 ---
 
-\<h3 align="left">◈ ABOUT ME\</h3>
+## 01 / THE DEVELOPER
 
-```yaml
-name: Fida Ur Rehman
-role: AI Engineer & Full-Stack Developer
-education: Master of Applied Artificial Intelligence
+![Animated ASCII Portrait](https://www.gitskins.com/api/section/portrait?username=fida-ur-rehman&theme=github-dark)
 
-interests:
-  - Artificial Intelligence
-  - Large Language Models
-  - Natural Language Processing
-  - Computer Vision
-  - Full-Stack Development
-  - AI Security & Responsible AI
+I'm Fida Ur Rehman, an AI enthusiast and Full-Stack Developer pursuing a Master of Applied Artificial Intelligence.
 
-currently_exploring:
-  - LLM Applications
-  - Deep Learning
-  - AI-powered Automation
-  - Intelligent Web Applications
+I enjoy building practical software, exploring intelligent systems and experimenting with emerging AI technologies.
 
-mindset: "Build. Experiment. Learn. Repeat."
-```
+**Currently interested in**
+
+- Artificial Intelligence & Deep Learning
+- Large Language Models & NLP
+- Computer Vision
+- AI Security & Responsible AI
+- Full-Stack Engineering
+
+> "Don't just use technology. Understand it, build with it, and make it useful."
 
 ---
 
-\<h3 align="left">◈ TECH STACK\</h3>
+## 02 / LIVE GITHUB SIGNAL
 
-\<div align="center">
-
-**Languages & Frameworks**
-
-\<img src="[https://skillicons.dev/icons?i=python,javascript,typescript,react,nodejs,express](https://skillicons.dev/icons?i=python,javascript,typescript,react,nodejs,express)" />
-
-\<br/>\<br/>
-
-**AI / Machine Learning**
-
-\<img src="[https://skillicons.dev/icons?i=pytorch,tensorflow,opencv](https://skillicons.dev/icons?i=pytorch,tensorflow,opencv)" />
-
-\<br/>\<br/>
-
-**Databases & Tools**
-
-\<img src="[https://skillicons.dev/icons?i=mongodb,mysql,git,github,docker,linux,vscode](https://skillicons.dev/icons?i=mongodb,mysql,git,github,docker,linux,vscode)" />
-
-\</div>
+![GitHub Statistics](https://www.gitskins.com/api/section/stats?username=fida-ur-rehman&theme=github-dark)
 
 ---
 
-\<h3 align="left">◈ FEATURED PROJECTS\</h3>
+## 03 / SELECTED WORK
 
-\<table> \<tr> \<td width="50%" valign="top">
+### 🛡️ SafeVision
 
-\<h3>🛡️ SafeVision\</h3>
+**AI-Powered Workplace Safety Monitoring**
 
-AI-powered workplace safety monitoring and incident reporting system.
+Building an intelligent workplace safety monitoring and incident reporting system using computer vision.
 
-**Tech:** YOLO11 · Computer Vision · Deep Learning
+`YOLO11` `Python` `Computer Vision` `Deep Learning`
 
-\</td> \<td width="50%" valign="top">
+### 🔐 Prompt Injection Defense
 
-\<h3>🔐 Prompt Injection Defense\</h3>
+**Exploring LLM Security**
 
-Exploring NLP-based techniques to detect and defend against prompt injection attacks.
+A project focused on detecting and defending against prompt injection attacks using NLP and language-model techniques.
 
-**Tech:** NLP · LLMs · AI Security
+`NLP` `LLMs` `AI Security`
 
-\</td>
-\</tr>
-\<tr>
-\<td width="50%" valign="top">
+### 🧠 ContextLens
 
-\<h3>🧠 ContextLens\</h3>
+**Dark Pattern Detection in UX**
 
-Exploring AI-based dark-pattern detection in user interface designs.
+Exploring a hybrid approach to identifying deceptive user-interface patterns through visual and language-based analysis.
 
-**Tech:** Computer Vision · NLP · Explainable AI
-
-\</td> \<td width="50%" valign="top">
-
-\<h3>🚀 What's Next?\</h3>
-
-Always experimenting with new ideas and building practical applications.
-
-**Focus:** AI · Automation · Full Stack
-
-\</td>
-\</tr>
-\</table>
+`Computer Vision` `NLP` `Explainable AI`
 
 ---
 
-\<h3 align="left">◈ GITHUB STATISTICS\</h3>
+## 04 / TECHNOLOGY ECOSYSTEM
 
-\<div align="center">
+![Technology Stack](https://www.gitskins.com/api/section/stack?username=fida-ur-rehman&theme=github-dark)
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=fida-ur-rehman&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=8B5CF6&icon_color=3B82F6&text_color=C9D1D9](https://github-readme-stats.vercel.app/api?username=fida-ur-rehman\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=8B5CF6\&icon_color=3B82F6\&text_color=C9D1D9)" />
+**Additional technologies I work with**
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=fida-ur-rehman&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=8B5CF6&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=fida-ur-rehman\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=8B5CF6\&text_color=C9D1D9)" />
-
-\<br/>\<br/>
-
-\<img width="70%" src="[https://streak-stats.demolab.com?user=fida-ur-rehman&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=3B82F6&currStreakLabel=8B5CF6](https://streak-stats.demolab.com?user=fida-ur-rehman\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=8B5CF6\&fire=3B82F6\&currStreakLabel=8B5CF6)" />
-
-\</div>
+![Skills](https://skillicons.dev/icons?i=python,javascript,typescript,react,nodejs,express,mongodb,mysql,pytorch,tensorflow,opencv,git,github,docker,linux&theme=dark)
 
 ---
 
-\<h3 align="left">◈ CONTRIBUTION ACTIVITY\</h3>
+## 05 / CONTRIBUTION UNIVERSE
 
-\<div align="center">
+![Animated Contribution Trail](https://www.gitskins.com/api/section/heatmap?username=fida-ur-rehman&theme=github-dark&style=snake)
 
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=fida-ur-rehman&bg_color=0D1117&color=8B5CF6&line=3B82F6&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=fida-ur-rehman\&bg_color=0D1117\&color=8B5CF6\&line=3B82F6\&point=FFFFFF\&area=true\&hide_border=true)" width="100%" />
-
-\</div>
+![GitHub Activity](https://github-readme-activity-graph.vercel.app/graph?username=fida-ur-rehman&bg_color=0d1117&color=8b5cf6&line=58a6ff&point=ffffff&area=true&hide_border=true)
 
 ---
 
-\<div align="center">
+## 06 / LET'S CONNECT
 
-### ✦ THINK. BUILD. INNOVATE. ✦
+Always interested in discussing AI, engineering, interesting projects and opportunities to build something meaningful.
 
-*Turning curiosity into code and ideas into impact.*
+[![GitHub](https://img.shields.io/badge/GitHub-fida--ur--rehman-181717?style=for-the-badge&logo=github)](https://github.com/fida-ur-rehman)
 
-\<br/>
+---
 
-\<img src="[https://komarev.com/ghpvc/?username=fida-ur-rehman&label=PROFILE+VIEWS&color=8B5CF6&style=flat-square](https://komarev.com/ghpvc/?username=fida-ur-rehman\&label=PROFILE+VIEWS\&color=8B5CF6\&style=flat-square)" />
+![Profile Views](https://komarev.com/ghpvc/?username=fida-ur-rehman&label=PROFILE+VISITORS&color=8b5cf6&style=flat-square)
 
-\<br/>\<br/>
+**THINK DEEP. BUILD SMART. SHIP SOMETHING REAL.**
 
-⭐ **If you find something interesting, feel free to explore my repositories!**
-
-\</div>
+<sub>Designed with curiosity · Powered by code · Always evolving.</sub>
